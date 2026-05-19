@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "727333484241",
+    "project_id": "driver-behaviors-98672",
+    "storage_bucket": "driver-behaviors-98672.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:727333484241:android:ead99a0ee34633fec377f0",
+        "android_client_info": {
+          "package_name": "com.driversafety.driver_safety_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfE31Sb-hrNJS24vBYQalKCJXyvZ6lAEs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
